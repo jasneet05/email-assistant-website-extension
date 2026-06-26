@@ -26,9 +26,5 @@ email-writer-react/.vite/
 Thumbs.db
 
 # --- Demo assets (added AFTER videos are embedded in README) ---
-# Uncomment the line below ONLY while README is not ready yet:
-email-writer-sb/docs/
+email-writer-sb/docs/*.mp4
 email-recording,ss/
-
-# --- README (uncomment to temporarily hide while not ready) ---
-email-writer-sb/README.md
