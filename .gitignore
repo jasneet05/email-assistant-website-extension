@@ -1,0 +1,34 @@
+# ===========================
+# ROOT .gitignore for email/
+# ===========================
+
+# --- Secrets (NEVER commit these) ---
+.env
+*.env
+.env.*
+
+# --- Java / Spring Boot ---
+email-writer-sb/target/
+email-writer-sb/.mvn/wrapper/maven-wrapper.jar
+email-writer-sb/*.iws
+email-writer-sb/*.iml
+email-writer-sb/*.ipr
+
+# --- Node / React ---
+email-writer-react/node_modules/
+email-writer-react/dist/
+email-writer-react/.vite/
+
+# --- IDE & OS files ---
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
+
+# --- Demo assets (added AFTER videos are embedded in README) ---
+# Uncomment the line below ONLY while README is not ready yet:
+email-writer-sb/docs/
+email-recording,ss/
+
+# --- README (uncomment to temporarily hide while not ready) ---
+email-writer-sb/README.md
